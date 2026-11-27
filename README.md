@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Samuel Evi Udueya
 
-<!--
-**samuelevi/samuelevi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior DevOps / Cloud Engineer | HashiCorp Certified: Terraform Associate
 
-Here are some ideas to get you started:
+I build and automate cloud infrastructure with Terraform on AWS, containerise apps with Docker, and ship them through CI/CD pipelines with security scanning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Terraform · AWS · Docker · GitHub Actions · Kubernetes · Helm · Linux · Bash · Python
+
+## Featured projects
+- [Voting App CI/CD](https://github.com/samuelevi/example-voting-app): pipeline with Trivy gate, GHCR and Helm
+- [Terraform modules](https://github.com/samuelevi/HUG_Terraform_Challenge2): reusable AWS modules with remote state
+- [Least-privilege IAM](https://github.com/samuelevi/terraform-least-privilege-iam): IAM roles validated with Checkov
+
+## Contact
+www.linkedin.com/in/samuel-udueya · evisammy001@gmail.com
